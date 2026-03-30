@@ -1,5 +1,5 @@
-from operations1 import add, subtract
-from operations2 import multiply, divide
+from operation1 import add, subtract
+from operation2 import multiply, divide
 
 print("Simple Calculator")
 print("1. Addition")
